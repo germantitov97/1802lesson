@@ -1,9 +1,0 @@
-smokers = {"Avi Ron", "Sara Kim", "Ben Azulay", "Nina Fox"}
-ride_bikes = {"Sara Kim", "Tom Green", "Nina Fox"}
-ride_motorcycles = {"Avi Ron", "Ben Azulay", "Nina Fox", "Eli Stone"}
-likes_skyjump = {"Avi Ron", "Nina Fox", "Sara Kim", "Dana Wolf"}
-suspects = {"Avi Ron","Sara Kim","Ben Azulay","Nina Fox","Tom Green","Eli Stone","Dana Wolf"}
-suspects_2 = suspects & (ride_bikes | ride_motorcycles)
-suspects_3 = suspects_2 & smokers
-suspects_4 = suspects_3 & likes_skyjump
-suspects_rideisboth = ride_motorcycles & ride_bikes
