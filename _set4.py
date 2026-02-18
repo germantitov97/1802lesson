@@ -30,3 +30,4 @@ print("1) The suspect rides a BIKE or a MOTORCYCLE", suspects & (ride_bikes | ri
 print("2) The suspect SMOKES", suspects_2 & smokers )
 print("3) The suspect likes SKYDIVING", suspects_3 & likes_skyjump )
 print("4) The suspect is NOT someone who rides BOTH bike AND motorcycle", (suspects_4 - suspects_rideisboth) )
+# print("The suspect is:", (ride_bikes | ride_motorcycles) & smokers & likes_skyjump - (ride_motorcycles & ride_bikes))
